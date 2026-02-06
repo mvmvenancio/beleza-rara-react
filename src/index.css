@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Configurações de Tema direto no CSS (Padrão v4) */
+@theme {
+  --color-primary: #E8B4BC;
+  --color-secondary: #C9A24D;
+  --color-dark: #1A1A1A;
+  --color-beige: #FAF9F6;
+  
+  --font-sans: "Poppins", ui-sans-serif, system-ui;
+  --font-serif: "Playfair Display", ui-serif, Georgia;
+}
+
+/* Estilos Globais Modernos */
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-beige); /* [cite: 346] */
+  color: var(--color-dark); /* [cite: 347] */
+  font-family: var(--font-sans); /* [cite: 345] */
+  -webkit-font-smoothing: antialiased; /* [cite: 348] */
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif); /* [cite: 352] */
+}
