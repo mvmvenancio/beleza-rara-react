@@ -1,16 +1,65 @@
-# React + Vite
+# 🌸 Beleza Rara — Centro de Beleza
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site institucional moderno e responsivo para um salão de beleza fictício chamado **Beleza Rara**, desenvolvido com **React + Vite + Tailwind CSS**.
 
-Currently, two official plugins are available:
+O projeto tem foco em **design premium**, experiência do usuário e boas práticas de front-end, simulando um site real de um centro de estética e beleza.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Visão Geral
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O **Beleza Rara** foi pensado para representar um salão feminino, elegante e contemporâneo, com identidade visual clean, tipografia sofisticada e layout responsivo para todos os dispositivos.
 
-## Expanding the ESLint configuration
+O site **não possui sistema de login**, sendo totalmente institucional.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **React**  
+- **Vite**
+- **Tailwind CSS (v4)**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **Google Fonts**
+  
+---
+
+## 🎨 Design & UX
+
+- Estilo **clean, feminino e sofisticado**
+- Paleta de cores suave (bege, rosa e dourado)
+- Tipografia elegante (serif + sans-serif)
+- Layout fluido e moderno
+- Efeito de vidro (glassmorphism) no header
+- Foco em experiência visual premium
+
+---
+
+## 📱 Responsividade
+
+O site é totalmente responsivo e funciona perfeitamente em:
+
+- 📱 Smartphones
+- 📲 Tablets
+- 💻 Desktops
+
+---
+
+## 📌 Funcionalidades Planejadas / Implementadas
+
+- ✅ Página inicial com Hero section
+- ✅ Header fixo moderno
+- ✅ Lista de serviços com valores fictícios
+- 🔄 Seção “Sobre o Salão”
+- 🔄 Galeria com imagens geradas por IA
+- 🔄 Depoimentos de clientes
+- 🔄 Mapa de localização (Google Maps)
+- 🔄 Integração com Instagram
+- 🔄 Botão de contato via WhatsApp
+- 🔄 Animações suaves e microinterações
+
+-----
+
+-----
